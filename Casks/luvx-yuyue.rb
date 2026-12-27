@@ -2,9 +2,9 @@
 cask "luvx-yuyue" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.3.1"
-  sha256 arm:   "8feeb7634aa85daca7901049ea5442edc2804e7bd2a60bc427329bab732be030",
-         intel: "9ea3884d14f865a3b8c1cd509a3cf178472f38adac54de4db88427b73008c6cb"
+  version "0.3.2"
+  sha256 arm:   "ff26f597bb0c6f7498ccce8e71b9db445cbd07d7c1f526a9751beb09918d4ff9",
+         intel: "95baa577f58182658d89958425716f2240742576ac5c347efa7617365c0aa255"
 
   url "https://gh-proxy.org/https://github.com/inokoru/yuyue/releases/download/v#{version}/Yuyue-mac-#{arch}.zip"
   name "语阅"
