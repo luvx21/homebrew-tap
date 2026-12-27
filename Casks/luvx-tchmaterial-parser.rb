@@ -2,9 +2,9 @@
 cask "luvx-tchmaterial-parser" do
   arch arm: "arm64", intel: "x64"
 
-  version "4.4"
-  sha256 arm:   "e9e3cb4128eb6ca1800df7050fd4643d7f5a240c12b9632d8b9d8786b8fd8c6c",
-         intel: "49261fac3c15ec059fedccfb09b53d21845831cf39c5d0e2d7417c9e1afe37f6"
+  version "4.5"
+  sha256 arm:   "0e161f919d398aa4df4b6eb64999d193822ab4a1c6a1a12047543b359cc34afd",
+         intel: "90f55747d49790cb3fe94b7593514479f3116e86ad2e94cef5967a3fc096f778"
 
   url "https://gh-proxy.org/https://github.com/happycola233/tchMaterial-parser/releases/download/v#{version}/tchMaterial-parser-mac-#{arch}.zip"
   name "tchMaterial-parser"
