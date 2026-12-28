@@ -2,9 +2,9 @@
 cask "luvx-mydouyin" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.3.42"
-  sha256 arm:   "8d9c59ca4a482be5d6c6e2d3ae1ce62c62830505ac8d67861c1f0bb1286be138",
-         intel: "9f0aa44d67e2848f00d84053c203e59fdfe92f8bdb9f8f811e8f3a4f08c86fef"
+  version "0.3.43"
+  sha256 arm:   "1cbc1236434c27a11b9b878e3c5ad9b11810851c6e9ca31fc50333d4b4efae38",
+         intel: "c1585fe88fa1ea85ef233ff7ea8aa423057b775a513b6810dcda29510f11580e"
 
   url "https://gh-proxy.org/https://github.com/margbug01/MyDouyin/releases/download/v#{version}/mydouyin-#{version}-#{arch}.dmg"
   name "MyDouyin"
