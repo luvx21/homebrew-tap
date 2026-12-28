@@ -16,6 +16,7 @@ cask_urls=(
     "https://${github}/lifedever/homebrew-tap/refs/heads/main/Casks/task-tick.rb"
     "https://${github}/localsend/homebrew-localsend/refs/heads/main/Casks/localsend.rb"
     "https://${github}/momenbasel/homebrew-pesty/refs/heads/main/Casks/pesty.rb"
+    "https://${github}/rustyardorg/homebrew-tap/refs/heads/main/Casks/rustyard.rb"
     "https://${github}/sorrycc/Mayoi/refs/heads/main/Casks/mayoi.rb"
     "https://${github}/t8y2/homebrew-tap/refs/heads/main/Casks/motty.rb"
     "https://${github}/ys-ll/homebrew-uniterm/refs/heads/main/Casks/uniterm.rb"

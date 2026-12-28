@@ -11,7 +11,26 @@ cask "luvx-clash-verge" do
   desc "Modern GUI proxy client based on Tauri"
   homepage "https://github.com/clash-verge-rev/clash-verge-rev"
 
+  livecheck do
+    url :url
+    strategy :github_latest
+  end
+
+  auto_updates true
   depends_on :macos
 
   app "Clash Verge.app"
+
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args: ["-dr", "com.apple.quarantine", "{{appdir}}/Clash Verge.app"]
+  end
+
+  zap trash: [
+    "~/Library/Application Scripts/io.github.clash-verge-rev.clash-verge-rev",
+    "~/Library/Application Support/io.github.clash-verge-rev.clash-verge-rev",
+    "~/Library/Caches/io.github.clash-verge-rev.clash-verge-rev",
+    "~/Library/Group Containers/io.github.clash-verge-rev.clash-verge-rev",
+    "~/Library/WebKit/io.github.clash-verge-rev.clash-verge-rev",
+  ]
 end
