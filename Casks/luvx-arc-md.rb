@@ -2,9 +2,9 @@
 cask "luvx-arc-md" do
   arch arm: "arm64", intel: "amd64"
 
-  version "1.0.1"
-  sha256 arm:   "56d0216e67c849fc6460e83b65d98ee5b1a47346f490e221d6368a60579ad4f3",
-         intel: "ac683600fc9279c3268d534a58386b4e750c840de6644e253a5e2e5196e907e4"
+  version "1.0.2"
+  sha256 arm:   "a44ebdd4dd45567a7985783ba82035121d25fab60f8f68fb68c4c22f13f05be3",
+         intel: "b2adb9ff90da21e73c1abee68ad01e19277871e2c13699129605780530fab4ae"
 
   url "https://gh-proxy.org/https://github.com/Ciao1019/ArcMD/releases/download/v#{version}/arcmd-#{version}-#{arch}.dmg"
   name "ArcMD"
