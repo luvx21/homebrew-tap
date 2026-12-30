@@ -2,9 +2,9 @@
 cask "luvx-mte" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.1.7"
-  sha256 arm:   "7d224d564712dcab47a133fabbaa29ab03299e8a1b8dda67ac996429553e7391",
-         intel: "1881106d8a50765a5a282a11ab10af896c450eb42be1cfb1ba4a516c567563cf"
+  version "0.1.8"
+  sha256 arm:   "b69e2199d9d40d32384ab1fb784d2174067d0fbd9bbd68c0e180b77ad3c7b75d",
+         intel: "db1c1118ecd915c5905e62a7a6e9080e7d231017fdb85adf49ca4bde4e9b3a2e"
 
   url "https://gh-proxy.org/https://github.com/Open-Mte/Mte/releases/download/v#{version}/mte-#{version}-#{arch}.dmg"
   name "MTE"
