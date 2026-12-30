@@ -1,6 +1,6 @@
 # auto-update: enabled=true repo=xxx/xxxx arm=Foo-#{version}-arm64.dmg intel=Foo-#{version}-x64.dmg
 cask "luvx-sample" do
-  arch arm: "arm64", intel: "x64"
+  arch arm: "arm64", intel: "amd64"
 
   version "1.0.0"
   sha256 arm:   "0000000000000000000000000000000000000000000000000000000000000000",
