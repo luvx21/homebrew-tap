@@ -1,4 +1,4 @@
-Actions自动更新（已改为自动扫描 `Casks/luvx-*.rb`，不再读取本 README 表格，下方表格仅作历史参考）：
+Actions自动更新：
 
 - 默认所有 `Casks/luvx-*.rb` 都会根据 cask 内的 `url`、`homepage`、`arch` 自动检查 GitHub 最新 Release，并用 `url` 匹配资产获取 sha256 后更新。
 - 在 rb 文件内通过注释控制是否更新及特殊覆盖（不加注释默认开启）：
