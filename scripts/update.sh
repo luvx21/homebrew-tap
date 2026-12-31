@@ -27,6 +27,7 @@ cask_urls+=(
     "https://${github}/Homebrew/homebrew-cask/refs/heads/main/Casks/l/lap.rb"
     "https://${github}/Homebrew/homebrew-cask/refs/heads/main/Casks/n/neohtop.rb"
     "https://${github}/Homebrew/homebrew-cask/refs/heads/main/Casks/o/orbit.rb"
+    "https://${github}/Homebrew/homebrew-cask/refs/heads/main/Casks/q/qbittorrent.rb"
     "https://${github}/Homebrew/homebrew-cask/refs/heads/main/Casks/z/zedis.rb"
 )
 
