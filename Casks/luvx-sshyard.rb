@@ -2,9 +2,9 @@
 cask "luvx-sshyard" do
   arch arm: "arm64", intel: "amd64"
 
-  version "1.20.1"
-  sha256 arm:   "7d7f57b45e4f7ba5f2d5b84ba050684c6ea944582fbb5881382443f2fd133540",
-         intel: "f0211a570ee7d1144bb1a56eed34ee7cb2bd7095d0e3dd1b37f019aa941054eb"
+  version "1.20.2"
+  sha256 arm:   "fa4fcf39e5d2166079bcdd3563dd75270b4d7e50d0d41d5bef2dbaff78c5b209",
+         intel: "2dcf376dde85269c8f9cda082e1aa86fdff3c14a88648841fdd6f0b755d75eff"
 
   url "https://gh-proxy.org/https://github.com/Licoy/sshyard/releases/download/v#{version}/sshyard-#{version}-#{arch}.dmg"
   name "SShYard"
