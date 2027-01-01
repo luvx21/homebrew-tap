@@ -10,16 +10,16 @@ on:
         required: false
         type: string
         default: ''
-  push:
-    branches: [ main ]
-    paths:
-      - 'Casks/luvx-*.rb'
-      - 'scripts/**'
-  pull_request:
-    branches: [ main ]
-    paths:
-      - 'Casks/luvx-*.rb'
-      - 'scripts/**'
+  # push:
+  #   branches: [ main ]
+  #   paths:
+  #     - 'Casks/luvx-*.rb'
+  #     - 'scripts/**'
+  # pull_request:
+  #   branches: [ main ]
+  #   paths:
+  #     - 'Casks/luvx-*.rb'
+  #     - 'scripts/**'
 
 permissions:
   contents: write  # 允许写入仓库内容（提交代码）
